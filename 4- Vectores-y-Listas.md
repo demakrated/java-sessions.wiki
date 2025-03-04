@@ -151,7 +151,10 @@ for (ArrayList<Integer> row : matrix) {
 - Calcular y mostrar el promedio.
 - Guardar los nombres de los estudiantes en un **ArrayList** y mostrarlos.
 
-### Código Base
+<details>
+
+<summary>Código Base</summary>
+
 ```java
 import java.util.ArrayList;
 import java.util.Scanner;
@@ -194,7 +197,7 @@ public class StudentRecords {
     }
 }
 ```
-
+</details>
 ---
 
 ## 5. Conclusión
