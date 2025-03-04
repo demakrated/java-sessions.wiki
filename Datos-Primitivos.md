@@ -32,7 +32,7 @@ byte edad = 25;
 - **Ejemplo:**
 
 ```java
-short temperatura = 32000;
+short temperature = 32000;
 ```
 
 ### 2.3 int (Entero)
@@ -41,7 +41,7 @@ short temperatura = 32000;
 - **Ejemplo:**
 
 ```java
-int poblacion = 1500000;
+int people = 1500000;
 ```
 
 ### 2.4 long
@@ -50,7 +50,7 @@ int poblacion = 1500000;
 - **Ejemplo:**
 
 ```java
-long distancia = 9223372036854775807L;
+long distance = 9223372036854775807L;
 ```
 
 ## 3. Tipos Numéricos de Punto Flotante
@@ -62,7 +62,7 @@ Estos tipos se utilizan para representar números con decimales.
 - **Ejemplo:**
 
 ```java
-float precio = 12.99f;
+float price = 12.99f;
 ```
 
 ### 3.2 double
@@ -80,7 +80,7 @@ double pi = 3.141592653589793;
 - **Ejemplo:**
 
 ```java
-char letra = 'A';
+char letter = 'A';
 ```
 
 ## 5. Tipo Booleano
@@ -89,7 +89,7 @@ char letra = 'A';
 - **Ejemplo:**
 
 ```java
-boolean esJavaDivertido = true;
+boolean isJAvaAwesome = true;
 ```
 
 ## 6. Conversión de Tipos de Datos
@@ -99,16 +99,16 @@ Java permite conversiones entre tipos de datos, pero algunas requieren conversi�
 Se realiza automáticamente cuando convertimos un tipo más pequeño en uno más grande.
 
 ```java
-int numeroEntero = 100;
-double numeroDecimal = numeroEntero; // Conversión automática
+int intNumber = 100;
+double decimalNumber = intNumber; // Conversión automática
 ```
 
 ### Conversión Explícita (Narrowing Casting)
 Se necesita un **casting** para convertir un tipo más grande a uno más pequeño.
 
 ```java
-double numeroDecimal = 9.78;
-int numeroEntero = (int) numeroDecimal; // Conversión manual
+double decimalNumber = 9.78;
+int intNumber = (int) decimalNumber; // Conversión manual
 ```
 
 ## 7. Ejercicios Prácticos
@@ -116,7 +116,7 @@ int numeroEntero = (int) numeroDecimal; // Conversión manual
 Declara e imprime en consola variables de cada tipo primitivo en Java.
 
 ```java
-public class TiposPrimitivos {
+public class PrimitiveTypes {
     public static void main(String[] args) {
         byte b = 10;
         short s = 200;
@@ -148,11 +148,11 @@ Escribe un programa que haga lo siguiente:
 ```java
 public class Casting {
     public static void main(String[] args) {
-        double numeroDecimal = 9.99;
-        int numeroEntero = (int) numeroDecimal;
+        double decimalNumber = 9.99;
+        int intNumber = (int) decimalNumber;
         
-        System.out.println("Número decimal: " + numeroDecimal);
-        System.out.println("Número entero después del casting: " + numeroEntero);
+        System.out.println("decimal Number: " + decimalNumber);
+        System.out.println("After casting: " + intNumber);
     }
 }
 ```
@@ -161,13 +161,13 @@ public class Casting {
 Escribe un programa que realice operaciones matemáticas con diferentes tipos de datos primitivos.
 
 ```java
-public class Operaciones {
+public class Operations {
     public static void main(String[] args) {
         int a = 10;
         int b = 3;
-        double resultado = (double) a / b;
+        double res = (double) a / b;
         
-        System.out.println("División: " + resultado);
+        System.out.println("Div: " + res);
     }
 }
 ```
