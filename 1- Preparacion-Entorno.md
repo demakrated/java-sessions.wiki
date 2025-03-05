@@ -1,7 +1,7 @@
-# Instalación de JDK 21 en Mac y Ubuntu
+# Instalación de JDK 21 en Mac y Windows
 
 ## 1. Introducción
-Java Development Kit (JDK) es el entorno necesario para compilar y ejecutar programas en Java. En esta guía, aprenderás cómo instalar JDK 21 en macOS y Ubuntu, además de cómo ejecutar una clase Java.
+Java Development Kit (JDK) es el entorno necesario para compilar y ejecutar programas en Java. En esta guía, aprenderás cómo instalar JDK 21 en macOS y Windows, además de cómo ejecutar una clase Java.
 
 ---
 
@@ -18,40 +18,30 @@ Si tienes Homebrew instalado, puedes usarlo para instalar OpenJDK 21 fácilmente
 ```sh
 brew install openjdk@21
 ```
-
+> Si no está homebrew instalado seguir la documentación en el [sitio oficial](https://brew.sh/)
+7
 ### 2.3 Configurar Java en macOS
 Después de la instalación, crea un enlace simbólico para que macOS reconozca la versión instalada:
 ```sh
 sudo ln -sfn $(brew --prefix openjdk@21)/libexec/openjdk.jdk /Library/Java/JavaVirtualMachines/openjdk-21.jdk
 ```
 
-### 2.4 Configurar variables de entorno
-Agrega estas líneas a tu archivo `~/.zshrc` o `~/.bashrc`:
-```sh
-echo 'export PATH="$(brew --prefix openjdk@21)/bin:$PATH"' >> ~/.zshrc
-source ~/.zshrc
-```
-
-Verifica la instalación ejecutando:
-```sh
-java -version
-```
-
 ---
 
-## 3. Instalación en Ubuntu
-### 3.1 Actualizar los paquetes
-Ejecuta el siguiente comando para asegurarte de que el sistema esté actualizado:
+## 3. Instalación en Windows
+### 3.1 Chocolatey como package manager
+Instalar chocolatey como package manager para windows. Abrir un PowerShell como administrador:
 ```sh
-sudo apt update && sudo apt upgrade -y
+Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))
 ```
 
-### 3.2 Instalar JDK 21 con apt
+### 3.2 Instalar JDK 21 con choco
 ```sh
-sudo apt install openjdk-21-jdk -y
+choco install openjdk --version=21.0.1
 ```
 
 ### 3.3 Verificar la instalación
+Cerrar la terminal y abrir una nueva:
 ```sh
 java -version
 ```
@@ -89,6 +79,17 @@ Hello, Java 21!
 
 ---
 
-## 5. Conclusión
-Ahora tienes JDK 21 instalado y puedes compilar y ejecutar programas en Java. Practica creando más clases y ejecutándolas para familiarizarte con el entorno de desarrollo.
+## 5. Instalación de VSCode
 
+### Windows
+```sh
+choco install vscode
+```
+
+### Mac
+```sh
+brew install --cask visual-studio-code
+```
+
+### Extensiones
+- Extension Pack for Java
