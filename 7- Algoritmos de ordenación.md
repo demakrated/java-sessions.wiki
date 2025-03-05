@@ -7,9 +7,9 @@ Comprender y aplicar dos algoritmos fundamentales de ordenamiento: **Bubble Sort
 
 ## **1. ¿Por qué necesitamos ordenar?**
 El ordenamiento es fundamental en programación porque:
-✔ Permite buscar datos más rápido.
-✔ Facilita la organización de estructuras de datos.
-✔ Se usa en muchos algoritmos más avanzados.
+- ✔ Permite buscar datos más rápido.
+- ✔ Facilita la organización de estructuras de datos.
+- ✔ Se usa en muchos algoritmos más avanzados.
 
 ---
 
