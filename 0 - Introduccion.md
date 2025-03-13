@@ -1,9 +1,9 @@
-# 📌 Lenguajes Compilados vs. Lenguajes Interpretados  
+# Lenguajes Compilados vs. Lenguajes Interpretados  
 
 ## 1️⃣ ¿Qué es un lenguaje compilado?  
 Un lenguaje compilado es aquel en el que el código fuente es transformado completamente en un archivo ejecutable antes de ser ejecutado. Esto se hace mediante un **compilador**, que traduce el código fuente a código máquina en un solo paso.  
 
-### 🔹 Ejemplos de lenguajes compilados  
+### Ejemplos de lenguajes compilados  
 - **C**  
 - **C++**  
 - **Go**  
@@ -22,10 +22,10 @@ Un lenguaje compilado es aquel en el que el código fuente es transformado compl
 
 ---
 
-## 2️⃣ ¿Qué es un lenguaje interpretado?  
+## 2¿Qué es un lenguaje interpretado?  
 Un lenguaje interpretado ejecuta el código línea por línea mediante un **intérprete** sin necesidad de una compilación previa.  
 
-### 🔹 Ejemplos de lenguajes interpretados  
+### Ejemplos de lenguajes interpretados  
 - **Python**  
 - **JavaScript**  
 - **PHP**  
@@ -44,7 +44,7 @@ Un lenguaje interpretado ejecuta el código línea por línea mediante un **int�
 
 ---
 
-## 3️⃣ Lenguajes Híbridos (Compilados + Interpretados)  
+## 3Lenguajes Híbridos (Compilados + Interpretados)
 Algunos lenguajes combinan lo mejor de ambos mundos: primero se compilan a un código intermedio y luego se interpretan en tiempo de ejecución.  
 
 ### 🔹 Ejemplos de lenguajes híbridos  
@@ -60,20 +60,22 @@ Algunos lenguajes combinan lo mejor de ambos mundos: primero se compilan a un c�
 ❌ **Mayor consumo de memoria y tiempo de arranque.**  
 ❌ **Dependencia de entornos de ejecución específicos (JVM, .NET, etc.).**  
 
+> Este va a ser nuestro caso de uso. Java y la JVM para su ejecución. Suficiente para entender los pros y contras de los lenguajes compilados y el control necesario para una buena programación
+
 ---
 
-## 4️⃣ ¿Cuándo usar cada tipo de lenguaje?  
+## 4¿Cuándo usar cada tipo de lenguaje?  
 | **Caso**                              | **Recomendación**           |
 |---------------------------------|--------------------------|
 | Aplicaciones de alto rendimiento | 🔹 **Lenguaje compilado** (C, C++, Rust) |
 | Scripts y automatización         | 🔹 **Lenguaje interpretado** (Python, Bash) |
 | Aplicaciones multiplataforma     | 🔹 **Lenguaje híbrido** (Java, C#) |
-| Desarrollo web (Frontend)        | 🔹 **Lenguaje interpretado** (JavaScript) |
+| Desarrollo web (Frontend)        | 🔹 **Lenguaje interpretado** (JavaScript + Frameworks) |
 
 ---
 
-## 📌 Conclusión  
+## Conclusión  
 No hay un tipo de lenguaje mejor que otro; todo depende del caso de uso. Los **lenguajes compilados** son ideales para rendimiento, mientras que los **interpretados** son más flexibles y rápidos de desarrollar. Los **híbridos** buscan combinar ambos enfoques.  
 
-📢 **Pregunta para reflexionar:** ¿Qué tipo de lenguaje crees que se adapta mejor si necesitas hacer un primer prototipo funcional para un clientee? 🚀
-¿Y si necesitas reimplementar un proceso para un banco que maneja millones de datos? ¿En qué lenguaje concreto crees que se haría la implementación? 🚀
+**Pregunta para reflexionar:** ¿Qué tipo de lenguaje crees que se adapta mejor si necesitas hacer un primer prototipo funcional para un clientee?
+¿Y si necesitas reimplementar un proceso para un banco que maneja millones de datos? ¿En qué lenguaje concreto crees que se haría la implementación?
