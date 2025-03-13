@@ -1,6 +1,6 @@
 # Lenguajes Compilados vs. Lenguajes Interpretados  
 
-## 1️⃣ ¿Qué es un lenguaje compilado?  
+## ¿Qué es un lenguaje compilado?  
 Un lenguaje compilado es aquel en el que el código fuente es transformado completamente en un archivo ejecutable antes de ser ejecutado. Esto se hace mediante un **compilador**, que traduce el código fuente a código máquina en un solo paso.  
 
 ### Ejemplos de lenguajes compilados  
@@ -22,7 +22,7 @@ Un lenguaje compilado es aquel en el que el código fuente es transformado compl
 
 ---
 
-## 2¿Qué es un lenguaje interpretado?  
+## ¿Qué es un lenguaje interpretado?  
 Un lenguaje interpretado ejecuta el código línea por línea mediante un **intérprete** sin necesidad de una compilación previa.  
 
 ### Ejemplos de lenguajes interpretados  
@@ -44,10 +44,10 @@ Un lenguaje interpretado ejecuta el código línea por línea mediante un **int�
 
 ---
 
-## 3Lenguajes Híbridos (Compilados + Interpretados)
+## Lenguajes Híbridos (Compilados + Interpretados)
 Algunos lenguajes combinan lo mejor de ambos mundos: primero se compilan a un código intermedio y luego se interpretan en tiempo de ejecución.  
 
-### 🔹 Ejemplos de lenguajes híbridos  
+### Ejemplos de lenguajes híbridos  
 - **Java (compila a bytecode y usa la JVM para ejecutarlo)**  
 - **C# (compila a CIL y usa el .NET Runtime para ejecutarlo)**  
 - **Python con PyPy (compilación JIT para acelerar la ejecución)**  
@@ -64,7 +64,7 @@ Algunos lenguajes combinan lo mejor de ambos mundos: primero se compilan a un c�
 
 ---
 
-## 4¿Cuándo usar cada tipo de lenguaje?  
+## ¿Cuándo usar cada tipo de lenguaje?  
 | **Caso**                              | **Recomendación**           |
 |---------------------------------|--------------------------|
 | Aplicaciones de alto rendimiento | 🔹 **Lenguaje compilado** (C, C++, Rust) |
