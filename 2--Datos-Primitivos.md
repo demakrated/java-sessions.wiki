@@ -111,7 +111,20 @@ double decimalNumber = 9.78;
 int intNumber = (int) decimalNumber; // Conversión manual
 ```
 
-## 7. Ejercicios Prácticos
+## 7. Tabla de tipos datos primitivos
+
+| Tipo | Tamaño | Valor por defecto | Ejemplo |
+|------|--------|------------------|---------|
+| `byte` | 8 bits | 0 | `byte b = 100;` |
+| `short` | 16 bits | 0 | `short s = 32000;` |
+| `int` | 32 bits | 0 | `int num = 100000;` |
+| `long` | 64 bits | 0L | `long bigNum = 10000000000L;` |
+| `float` | 32 bits | 0.0f | `float price = 10.99f;` |
+| `double` | 64 bits | 0.0 | `double pi = 3.14159;` |
+| `char` | 16 bits | '\u0000' | `char letter = 'A';` |
+| `boolean` | 1 bit | false | `boolean isJavaFun = true;` |
+
+## 8. Ejercicios Prácticos
 ### Ejercicio 1: Declaración de Variables
 Declara e imprime en consola variables de cada tipo primitivo en Java.
 
@@ -172,6 +185,6 @@ public class Operations {
 }
 ```
 
-## 8. Conclusión
+## 9. Conclusión
 Los tipos de datos primitivos en Java son fundamentales para la programación eficiente. Comprender su uso y las conversiones entre ellos es esencial para escribir código optimizado y libre de errores.
 
