@@ -99,7 +99,30 @@ public class DoWhileExample {
 }
 ```
 
-## 4. Ejercicios Prácticos
+## 4. Tabla Resumen
+
+| **Category**                 | **Operator/Syntax** | **Description** |
+|------------------------------|--------------------|----------------|
+| **Arithmetic Operators**     | `+`               | Addition       |
+|                              | `-`               | Subtraction    |
+|                              | `*`               | Multiplication |
+|                              | `/`               | Division       |
+|                              | `%`               | Modulus (Remainder) |
+| **Loop Syntax**              | `for`             | `for(initialization; condition; update) { // code }` |
+|                              | `while`           | `while(condition) { // code }` |
+|                              | `do-while`        | `do { // code } while(condition);` |
+| **Boolean Comparators**      | `==`              | Equal to       |
+|                              | `!=`              | Not equal to   |
+|                              | `>`               | Greater than   |
+|                              | `<`               | Less than      |
+|                              | `>=`              | Greater than or equal to |
+|                              | `<=`              | Less than or equal to |
+| **Boolean Operators**        | `&&`              | Logical AND    |
+|                              | `||`              | Logical OR     |
+|                              | `!`               | Logical NOT    |
+
+
+## 5. Ejercicios Prácticos
 
 ### Ejercicio 1: Uso de If-Else
 Escribe un programa que determine si un número ingresado por el usuario es par o impar.
