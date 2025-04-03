@@ -118,7 +118,7 @@ public class DoWhileExample {
 |                              | `>=`              | Greater than or equal to |
 |                              | `<=`              | Less than or equal to |
 | **Boolean Operators**        | `&&`              | Logical AND    |
-|                              | `||`              | Logical OR     |
+|                              | `\|\|`              | Logical OR     |
 |                              | `!`               | Logical NOT    |
 
 
