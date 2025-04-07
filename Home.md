@@ -1,1 +1,1 @@
-La tabla de ocntenido está a la derecha
+La tabla de contenido está a la derecha
