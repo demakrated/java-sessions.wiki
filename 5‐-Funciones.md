@@ -131,4 +131,10 @@ System.out.println("Factorial: " + result);
 ---
 
 ### **Ejercicio Práctico**  
-Escribe una función en Java que reciba una lista de números enteros y devuelva el número más grande de la lista. Luego, pruébala en `main`.  
+Escribe una función en Java que reciba una lista de números enteros y devuelva el número más grande de la lista. Luego, pruébala en `main`.
+
+1. Crea una función multiply que reciba dos enteros y devuelva su producto.
+2. Haz una función isEven que devuelva true si un número es par y false si es impar.
+3. Escribe una función maxOfThree que reciba tres enteros y devuelva el mayor de ellos.
+4. Crea una función printTable que reciba un número y muestre su tabla de multiplicar del 1 al 10.
+5. Programa una función factorial que reciba un entero y devuelva su factorial (ej. factorial(5) = 120).
