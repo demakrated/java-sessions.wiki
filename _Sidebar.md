@@ -1,3 +1,7 @@
 - [Introduccion](https://github.com/demakrated/java-sessions/wiki/)
 - [Java](https://github.com/demakrated/java-sessions/wiki/)
-- ## 1- [Preparacion-Entorno](https://github.com/demakrated/java-sessions/wiki/1--Preparacion-Entorno)
+- [1- Preparacion-Entorno](https://github.com/demakrated/java-sessions/wiki/1--Preparacion-Entorno)
+- [2- Datos Primitivos](https://github.com/demakrated/java-sessions/wiki/2--Datos-Primitivos)
+  - [2.1- Variables](https://github.com/demakrated/java-sessions/wiki/2.1-%E2%80%90-Variables)
+  - [2.1.1- Ejercicios variables y tipos primitivos](https://github.com/demakrated/java-sessions/wiki/2.1.1-Ejercicios-variables-y-tipos-primitivos)
+  - [2.2- Operadores Aritméticos, Booleanos y Comparadores](https://github.com/demakrated/java-sessions/wiki/2.2-%E2%80%90-Operadores-Aritm%C3%A9ticos,-Booleanos-y-Comparadores)
