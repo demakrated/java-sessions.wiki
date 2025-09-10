@@ -11,4 +11,6 @@
   - [3.1- Caso Práctico 1](https://github.com/demakrated/java-sessions/wiki/3.1--Caso-Pr%C3%A1ctico-1)
 - [4- Vectores y Listas](https://github.com/demakrated/java-sessions/wiki/4--Vectores-y-Listas)
 - [5‐ Funciones](https://github.com/demakrated/java-sessions/wiki/5-%E2%80%90-Funciones)
-  - [5.1- Continuación Caso Práctico](https://github.com/demakrated/java-sessions/wiki/5.1--Continuaci%C3%B3n-Caso-Pr%C3%A1ctico)
+  - [5.1‐ Caso Práctico 2](https://github.com/demakrated/java-sessions/wiki/5.1%E2%80%90-Caso-Pr%C3%A1ctico-2)
+- [6- Scope de variables](https://github.com/demakrated/java-sessions/wiki/6--Scope-de-variables)
+- [7- Algoritmos de ordenación](https://github.com/demakrated/java-sessions/wiki/7--Algoritmos-de-ordenaci%C3%B3n)
